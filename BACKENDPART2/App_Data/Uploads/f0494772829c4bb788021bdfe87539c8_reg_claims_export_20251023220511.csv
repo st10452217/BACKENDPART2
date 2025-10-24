@@ -1,0 +1,175 @@
+ClaimId,Type,Amount,Date,Status,Feedback,Name,Surname,Email,ContractId,Phone
+"C1234","Lectures","2300","2024-04-25","Pending","","","","","",""
+"C1235","Tutors","4500","2024-04-20","Approved","","","","","",""
+"C1236","Managers","1800","2024-04-18","Rejected","","","","","",""
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>
+	Contact - My ASP.NET Claims App
+</title><script src="/Scripts/modernizr-2.8.3.js"></script>
+<link href="/Content/bootstrap.css" rel="stylesheet"/>
+<link href="/Content/Site.css" rel="stylesheet"/>
+<link href="favicon.ico" rel="shortcut icon" type="image/x-icon" /></head>
+<body>
+    <form method="post" action="./Claims" id="ctl01">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="Td1xMjuu2gEyRWDUSYTsfteJ/UHg0WWKUh4zRmS/PIX1lqvOpBLjMkNZDGYjq2iWWg36pMSd0kckuYXFQptQ2vapGSkbJ858MxPHN31Lh18FMmPoRDgrZK2TDQ/j1XVZyV1oubG+4ZTAm5XQj5vXiI0c8olnUQfBEQmr0mz+KDZgqU6QrexmqeDBnC4rTwY50efDC6AtxnrIVcm3j6TE4sMmKSn1Bt+jkn0QPyEl5x8OU1A4rBgdFWaiFTUeQHl/0RrDGyJaHOweZ7VXSkYwnJ2jFCZKSaRJ4pQNQUjc7GUUq8FdKRUASExvLnSorltRbwgPk8oLQp+3Lq7cbqCGEqajIGZwy+OcLsxwWnqx4/+Yi+qFV2uue6fGXku/9oiLYErYmHhRbNWX6rG8yLqlag53d7Nla7UpV8cSEbeWnHLSqgGZRZG06raVa7VdJ+k3CmRl43a+Mfq3lSEdLAJA9aMvjrr17wYUxfrzHUf8mSn5PoMZgXgwt32DkWGlzh5ub6xbjVSKi/9zL0IOyOqYZAd05s9snZesr26KQQYmDVatr2hXwzoqQuI+E5jX6jodhX2IAUZsrT9ILp6lQB0dC4WUffGP1POlcpbD7XWuJQE4B8Ol72jSmjnqaQPes4IqNcFLj0vfGqXUtDNWCPVPtZqzSoW6qHgAkhbbXH9Y0QhwdUvtrQiWUlwigZgj6r6rzklG3RNlZZp2IPIeY1V7vs38aUk7JUAEsw0RSbGJzsOeHDVN1yrIxe9AVUpzJ5Dz4dYiEznOwrG/+/vVvTAFjZyMGlXIJaFVJ7YWq6NN/ZXu/bjsKDrzDhOVaFmGUNro40ztEj6u6d9aC5EqyAWfX8vOnD7LzFB3ekdnvYor7l/1Ddx/kx1wYgrYdHGwTHmvhEKynjxUSi0cK/nB65DKyh351usPng+ug6z2q1ad0GdF72FUubYXG3z1G/LwbIZsm0P0TDo/hm3x4yNawqiB48yNVulTPG3RxXAiSVz2neKaK3xI/VRK6yjvRRTn44YM2y/M2pm8SSkeD4eWhLfEn2gA0XNJV/lFcAKlG2yfT98LHY551HHxFZXh5amGVLR8Vba62+T2ynjJooiFqIyalymv+Ji+5Bq3Tc+b0UybyW7yiGv6Yij/jQ6BTBs1It0vgqLPxHQK7TYOA96np56vPf307vHxHg5nvf1Z6D/UIPU=" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['ctl01'];
+if (!theForm) {
+    theForm = document.ctl01;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+
+<script src="/bundles/MsAjaxJs?v=D6VN0fHlwFSIWjbVzi6mZyE9Ls-4LNrSSYVGRU46XF81" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+if (typeof(Sys) === 'undefined') throw new Error('ASP.NET Ajax client-side framework failed to load.');
+//]]>
+</script>
+
+<script src="scripts/jquery-3.7.0.js" type="text/javascript"></script>
+<script src="/bundles/WebFormsJs?v=N8tymL9KraMLGAMFuPycfH3pXe6uUlRXdhtYv8A_jUU1" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="DE48406C" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="2gjdcc9gcS+JukfM0oRhuqvWux6IBowrtf4mxgjnY8ewEvn8VhhP/aWQlpKR1JKm03owQ3978CTQg1Rp3dI6LjL70nlB3LkdeWbKF6gEYdB0xND5JiGNxgHU7OOgijLaunp45uE52LNxnK4xF4WAfKCrXllNTwytfuOY1fdrkqIAZsD0r3TdcChLUQui/2bx6hj3xlKBevtW8PtCzgoSFerjazRcpF3XeWyCEJgzGTXMSV786W8miFDU89a7jg/o0V/Gw3aH2mgHFR1WoYEFEr0IhOEljzeJmFaPnRzgzTXhNMaW1fxsDamgvXzFxU4P" />
+</div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$ctl09', 'ctl01', ['tctl00$MainContent$upClaims','MainContent_upClaims'], ['ctl00$MainContent$RefreshTimer','MainContent_RefreshTimer'], [], 90, 'ctl00');
+//]]>
+</script>
+
+
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-dark bg-dark">
+            <div class="container">
+                <a href="./" class="navbar-brand">SMART CLAIMER</a>
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" title="Toggle navigation" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item"><a href="./" class="nav-link">HOME</a></li>
+                        <li class="nav-item"><a href="About" class="nav-link">User Dashboard</a></li>
+                        <li class="nav-item"><a href="Claims" class="nav-link">Claims</a></li>
+                        <li class="nav-item"><a href="Co%20ordinator%20Dashboard" class="nav-link">Co ordinator Dashboard</a></li>
+                        <li class="nav-item"><a href="Claim%20Details" class="nav-link">Claim Details</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="container body-content">
+            
+    <main aria-labelledby="title" class="claims-container">
+        <h1 class="claims-header">Claims History</h1>
+
+        <div class="claims-controls">
+            <input name="ctl00$MainContent$SearchBox" type="text" id="MainContent_SearchBox" class="search-input" placeholder="Search by type, status, etc." />
+            <select name="ctl00$MainContent$FilterType" id="MainContent_FilterType" class="filter-select">
+	<option selected="selected" value="">All Types</option>
+	<option value="Lectures">Lectures</option>
+	<option value="Tutors">Tutors</option>
+	<option value="Managers">Managers</option>
+
+</select>
+            <input type="submit" name="ctl00$MainContent$SearchButton" value="Search" id="MainContent_SearchButton" class="search-button" />
+        </div>
+
+        <div id="MainContent_upClaims">
+	
+                <span id="MainContent_RefreshTimer" style="visibility:hidden;display:none;"></span>
+                <div>
+		<table class="claim-table" cellspacing="0" rules="all" border="1" id="MainContent_GridViewClaims" style="border-collapse:collapse;">
+			<tr>
+				<th scope="col">Claim ID</th><th scope="col">Type</th><th scope="col">Amount</th><th scope="col">Date</th><th scope="col">Status</th><th scope="col">Feedback</th><th scope="col">Actions</th>
+			</tr><tr>
+				<td>C1234</td><td>Lectures</td><td>R2,300.00</td><td>2024-04-25</td><td>
+                                <span class='status-badge pending'>
+                                    Pending
+                                </span>
+                            </td><td>
+                                <input name="ctl00$MainContent$GridViewClaims$ctl02$FeedbackTextBox" type="text" id="MainContent_GridViewClaims_FeedbackTextBox_0" style="width:100%;" />
+                                
+                            </td><td>
+                                
+                                &nbsp;
+                                
+                            </td>
+			</tr><tr>
+				<td>C1235</td><td>Tutors</td><td>R4,500.00</td><td>2024-04-20</td><td>
+                                <span class='status-badge approved'>
+                                    Approved
+                                </span>
+                            </td><td>
+                                <input name="ctl00$MainContent$GridViewClaims$ctl03$FeedbackTextBox" type="text" id="MainContent_GridViewClaims_FeedbackTextBox_1" style="width:100%;" />
+                                
+                            </td><td>
+                                
+                                &nbsp;
+                                
+                            </td>
+			</tr><tr>
+				<td>C1236</td><td>Managers</td><td>R1,800.00</td><td>2024-04-18</td><td>
+                                <span class='status-badge rejected'>
+                                    Rejected
+                                </span>
+                            </td><td>
+                                <input name="ctl00$MainContent$GridViewClaims$ctl04$FeedbackTextBox" type="text" id="MainContent_GridViewClaims_FeedbackTextBox_2" style="width:100%;" />
+                                
+                            </td><td>
+                                
+                                &nbsp;
+                                
+                            </td>
+			</tr>
+		</table>
+	</div>
+            
+</div>
+
+        <div class="export-area">
+            <input type="submit" name="ctl00$MainContent$ExportButton" value="Export to CSV" id="MainContent_ExportButton" class="export-button" />
+            <span id="MainContent_StatusLabel" class="status-message"></span>
+        </div>
+    </main>
+
+            <hr />
+            <footer>
+                <p>&copy; 2025 - My ASP.NET Application</p>
+            </footer>
+        </div>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+Sys.Application.add_init(function() {
+    $create(Sys.UI._Timer, {"enabled":true,"interval":10000,"uniqueID":"ctl00$MainContent$RefreshTimer"}, null, null, $get("MainContent_RefreshTimer"));
+});
+//]]>
+</script>
+</form>
+    <script src="/Scripts/bootstrap.js"></script>
+
+</body>
+</html>
